@@ -1,0 +1,11 @@
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: pink;
+    transition: 0.3s;
+}
+
+.box.active {
+    background-color: coral;
+    transform: scale(1.1);
+}
